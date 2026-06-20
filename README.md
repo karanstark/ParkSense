@@ -11,7 +11,6 @@
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://docker.com)
 [![YOLOv8](https://img.shields.io/badge/YOLOv8-Ultralytics-FF6B00)](https://ultralytics.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![CI/CD](https://github.com/yourusername/ParkSense/actions/workflows/ci.yml/badge.svg)](https://github.com/yourusername/ParkSense/actions)
 [![Coverage](https://codecov.io/gh/yourusername/ParkSense/branch/main/graph/badge.svg)](https://codecov.io/gh/yourusername/ParkSense)
 
 **ParkSense AI** is a production-grade, full-stack smart city platform that leverages computer vision (YOLOv8), time-series forecasting (Prophet + LSTM), and geospatial analytics (PostGIS) to detect parking violations, predict enforcement hotspots, and optimise officer deployment — reducing urban congestion and maximising fine collection efficiency.

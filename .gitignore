@@ -1,0 +1,259 @@
+# =============================================================
+#  ParkSense AI — .gitignore
+#  Covers: Python, Node.js, Docker, ML models, secrets
+# =============================================================
+
+# ─── Secrets & Environment ───────────────────────────────────
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+# Keep the example template committed
+!.env.example
+
+# ─── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+.python-version
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+*.py,cover
+nosetests.xml
+test-results/
+junit*.xml
+
+# mypy / pyright / ruff caches
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyright/
+.ruff_cache/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints
+*.ipynb
+
+# Profiling
+*.prof
+*.lprof
+
+# ─── Node.js / React / Vite ──────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build output
+dist/
+dist-ssr/
+build/
+.next/
+.nuxt/
+.output/
+out/
+
+# Vite
+*.local
+.vite/
+
+# Package manager locks (keep one, ignore others)
+# Uncomment whichever you don't use:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# TypeScript
+*.tsbuildinfo
+
+# ESLint / Prettier caches
+.eslintcache
+.prettiercache
+.stylelintcache
+
+# Storybook
+storybook-static/
+
+# ─── ML Models & Weights ─────────────────────────────────────
+# Never commit large binary model files — use DVC or model registry instead
+*.pt
+*.pth
+*.onnx
+*.pb
+*.h5
+*.keras
+*.pkl
+*.pickle
+*.joblib
+*.bin
+*.safetensors
+models/*.pt
+models/*.pth
+ml/models/
+ml/weights/
+ml/runs/
+runs/
+
+# DVC
+.dvc/
+*.dvc
+dvc.lock
+
+# ─── Data Files ──────────────────────────────────────────────
+# Raw data should not be committed; keep the .gitkeep placeholder
+data/raw/*.csv
+data/raw/*.json
+data/raw/*.parquet
+data/raw/*.xlsx
+data/raw/*.xls
+!data/raw/.gitkeep
+
+data/processed/
+data/interim/
+data/external/
+
+# ─── Docker ──────────────────────────────────────────────────
+# Ignore local override files
+docker-compose.override.yml
+docker-compose.local.yml
+.dockerignore.local
+
+# ─── Logs ────────────────────────────────────────────────────
+*.log
+*.log.*
+logs/
+log/
+nginx/logs/
+api/logs/
+ml/logs/
+
+# ─── Databases & Migrations (local) ──────────────────────────
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+alembic/versions/*.pyc
+
+# ─── OS-Specific ─────────────────────────────────────────────
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+
+# ─── IDEs & Editors ──────────────────────────────────────────
+# VSCode
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json.example
+
+# JetBrains (PyCharm, WebStorm, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim/Neovim
+*.swp
+*.swo
+*.swn
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+Session.vim
+Sessionx.vim
+.netrwhist
+tags
+[._]ss[a-gi-z]
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+auto-save-list
+tramp
+.\#*
+
+# ─── Certificates & Keys ─────────────────────────────────────
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+infra/nginx/certs/
+!infra/nginx/certs/.gitkeep
+
+# ─── Terraform / Infrastructure ──────────────────────────────
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# ─── Miscellaneous ───────────────────────────────────────────
+*.bak
+*.tmp
+*.temp
+*.orig
+*.rej
+.cache/
+tmp/
+temp/
+scratch/
+.benchmarks/

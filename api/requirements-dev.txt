@@ -1,0 +1,11 @@
+# Development & testing dependencies
+pytest==7.4.4
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+httpx==0.26.0
+black==24.1.1
+ruff==0.1.14
+mypy==1.8.0
+aiosqlite==0.20.0
+factory-boy==3.3.0
+Faker==22.2.0
